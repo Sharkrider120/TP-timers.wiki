@@ -1,0 +1,2 @@
+To setup TP-Timers you will need to download the TouchPortal Page and the Files
+1. Step 1 download all files from [here](https://github.com/Sharkrider120/TP-timers/releases/tag/untagged-34cd3d543edc7e43b6ff) 
